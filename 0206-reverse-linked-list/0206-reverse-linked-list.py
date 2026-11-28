@@ -8,14 +8,14 @@ class Solution:
         prev: ListNode | None = None
         curr: ListNode | None = head
 
-        if not head:
-            return None
+        if head is None:
+            return head
 
         while curr:
-            temp = curr.next
+            temp: ListNode | None = curr.next
             curr.next = prev
-            
+
             prev = curr
             curr = temp
-        
+
         return prev
