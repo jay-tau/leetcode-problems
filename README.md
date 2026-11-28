@@ -137,6 +137,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/jay-tau/leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/jay-tau/leetcode-problems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/jay-tau/leetcode-problems/tree/master/0088-merge-sorted-array) |
+| [0876-middle-of-the-linked-list](https://github.com/jay-tau/leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -208,4 +209,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0078-subsets](https://github.com/jay-tau/leetcode-problems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/jay-tau/leetcode-problems/tree/master/0079-word-search) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/jay-tau/leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
