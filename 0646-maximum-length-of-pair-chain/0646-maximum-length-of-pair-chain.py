@@ -1,18 +1,13 @@
-from pprint import pprint
-
 class Solution:
     def findLongestChain(self, pairs: list[list[int]]) -> int:
         pairs.sort(key=lambda p: p[1])
-        pprint(pairs)
 
-        ans = 0
+        max_chain_len = 0
         current_max = float("-inf")
 
-        for pair in pairs:
-            a, b = pair
-
+        for a, b in pairs:
             if a > current_max:
                 current_max = b
-                ans += 1
-        
-        return ans
+                max_chain_len += 1
+
+        return max_chain_len
