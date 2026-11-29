@@ -9,5 +9,8 @@ class Solution:
                 return False
             
             max_reach = max(max_reach, i + nums[i])
+
+            if max_reach >= n-1:
+                return True
             
-        return max_reach >= n-1
+        return False
