@@ -3,6 +3,8 @@ from collections import deque
 
 class Solution:
     def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
+        m: int = len(nums1)
+
         stack = deque()
         d = {}
 
@@ -19,12 +21,9 @@ class Solution:
             # Insert current element into stack
             stack.append(x)
 
-        ans = [d.get(x, -1) for x in nums1]
-        # for x in nums1:
-        #     ans.append(d.get(x, -1))
-        #     # if x in d:
-        #     #     ans.append(d[x])
-        #     # else:
-        #     #     ans.append(-1)
+        ans = [-1] * m
+        for i, x in enumerate(nums1):
+            if x in d:
+                ans[i] = d[x]
 
         return ans
