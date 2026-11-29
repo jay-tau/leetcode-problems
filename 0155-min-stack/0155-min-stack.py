@@ -8,7 +8,7 @@ class MinStack:
 
     def push(self, value: int) -> None:
         self.data.append(value)
-        if len(self.mins) > 0:
+        if self.mins:
             self.mins.append(min(self.mins[-1], value))
         else:
             self.mins.append(value)
