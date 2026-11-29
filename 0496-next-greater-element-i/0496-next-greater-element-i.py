@@ -12,20 +12,19 @@ class Solution:
                 stack_element = stack[-1]
                 if stack_element >= x:
                     break
-                
+
                 stack.pop()
                 d[stack_element] = x
-            
+
             # Insert current element into stack
             stack.append(x)
-        
+
         ans = []
         for x in nums1:
-            if x in d:
-                ans.append(d[x])
-            else:
-                ans.append(-1)
-        
-        return ans
-            
+            ans.append(d.get(x, -1))
+            # if x in d:
+            #     ans.append(d[x])
+            # else:
+            #     ans.append(-1)
 
+        return ans
