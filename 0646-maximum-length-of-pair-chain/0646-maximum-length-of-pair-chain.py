@@ -1,13 +1,13 @@
 class Solution:
     def findLongestChain(self, pairs: list[list[int]]) -> int:
-        pairs.sort(key=lambda p: p[1])
+        pairs.sort(key=lambda p: p[1]) # Sort by upper bound of interval
 
-        max_chain_len = 0
-        current_max = float("-inf")
+        chain_len = 0
+        prev_end = float("-inf")
 
         for a, b in pairs:
-            if a > current_max:
-                current_max = b
-                max_chain_len += 1
+            if a > prev_end:
+                prev_end = b
+                chain_len += 1
 
-        return max_chain_len
+        return chain_len
