@@ -1,10 +1,13 @@
+from collections import deque
+
+
 class MinStack:
-    data: list[int]
-    mins: list[int]
+    data: deque[int]
+    mins: deque[int]
 
     def __init__(self):
-        self.data: list[int] = []
-        self.mins: list[int] = []
+        self.data: list[int] = deque()
+        self.mins: list[int] = deque()
 
     def push(self, value: int) -> None:
         self.data.append(value)
@@ -14,8 +17,8 @@ class MinStack:
             self.mins.append(value)
 
     def pop(self) -> None:
-        del self.data[-1]
-        del self.mins[-1]
+        self.data.pop()
+        self.mins.pop()
 
     def top(self) -> int:
         return self.data[-1]
