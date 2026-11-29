@@ -152,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/jay-tau/leetcode-problems/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/jay-tau/leetcode-problems/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/jay-tau/leetcode-problems/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -222,4 +223,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/jay-tau/leetcode-problems/tree/master/0206-reverse-linked-list) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/jay-tau/leetcode-problems/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
