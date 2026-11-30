@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jay-tau/leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/jay-tau/leetcode-problems/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/jay-tau/leetcode-problems/tree/master/0169-majority-element) |
+| [0213-house-robber-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/jay-tau/leetcode-problems/tree/master/0410-split-array-largest-sum) |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0053-maximum-subarray](https://github.com/jay-tau/leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jay-tau/leetcode-problems/tree/master/0055-jump-game) |
 | [0152-maximum-product-subarray](https://github.com/jay-tau/leetcode-problems/tree/master/0152-maximum-product-subarray) |
+| [0213-house-robber-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0213-house-robber-ii) |
 | [0410-split-array-largest-sum](https://github.com/jay-tau/leetcode-problems/tree/master/0410-split-array-largest-sum) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jay-tau/leetcode-problems/tree/master/0646-maximum-length-of-pair-chain) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jay-tau/leetcode-problems/tree/master/3882-minimum-xor-path-in-a-grid) |
