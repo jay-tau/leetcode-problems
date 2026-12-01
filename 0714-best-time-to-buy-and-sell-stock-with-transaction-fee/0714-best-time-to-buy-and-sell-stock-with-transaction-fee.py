@@ -6,18 +6,19 @@ class Solution:
         n: int = len(prices)
 
         @cache
-        def f(day: int, bought: bool) -> int|float:
+        def f(day: int, bought: bool) -> int | float:
             if day >= n:
                 return 0
-            
+
             res: int = 0
-            if not bought:
-                res = max(res, -prices[day] + f(day+1, True))
+
+            if bought:
+                res = max(res, +prices[day] - fee + f(day + 1, False))
             else:
-                res = max(res, +prices[day] - fee + f(day+1, False))
-            # continue
-            res = max(res, 0 + f(day+1, bought))
-            
+                res = max(res, -prices[day] + f(day + 1, True))
+
+            res = max(res, 0 + f(day + 1, bought))
+
             return res
-        
+
         return f(0, False)
