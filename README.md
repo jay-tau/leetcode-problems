@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/jay-tau/leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/jay-tau/leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jay-tau/leetcode-problems/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/jay-tau/leetcode-problems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/jay-tau/leetcode-problems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/jay-tau/leetcode-problems/tree/master/0079-word-search) |
@@ -74,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/jay-tau/leetcode-problems/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/jay-tau/leetcode-problems/tree/master/0733-flood-fill) |
@@ -87,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/jay-tau/leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/jay-tau/leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jay-tau/leetcode-problems/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0152-maximum-product-subarray](https://github.com/jay-tau/leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0213-house-robber-ii) |
 | [0410-split-array-largest-sum](https://github.com/jay-tau/leetcode-problems/tree/master/0410-split-array-largest-sum) |
