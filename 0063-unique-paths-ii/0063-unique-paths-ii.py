@@ -12,10 +12,10 @@ class Solution:
                 return 0
             if obstacleGrid[x][y] == 1:
                 return 0
-            if x == m-1 and y == n-1:
+
+            if x == m - 1 and y == n - 1:
                 return 1
-            
-            return f(x+1, y) + f(x, y+1)
-        
+
+            return f(x + 1, y) + f(x, y + 1)
+
         return f(0, 0)
-            
