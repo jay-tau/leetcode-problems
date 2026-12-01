@@ -6,7 +6,7 @@ class Solution:
         n: int = len(prices)
 
         @cache
-        def f(day: int, bought: bool) -> int | float:
+        def f(day: int, bought: bool) -> int:
             if day >= n:
                 return 0
 
