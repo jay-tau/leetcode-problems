@@ -8,8 +8,8 @@ class Solution:
                 def is_valid(x: int, y: int) -> bool:
                     return 0 <= x < m and 0 <= y < n and grid[x][y] == "1"
 
-                dx: tuple[int] = (-1, 1, 0, 0)
-                dy: tuple[int] = (0, 0, -1, 1)
+                dx: tuple[int, ...] = (-1, 1, 0, 0)
+                dy: tuple[int, ...] = (0, 0, -1, 1)
 
                 ans: list[tuple[int]] = []
 
