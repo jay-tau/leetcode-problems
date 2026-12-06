@@ -49,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/jay-tau/leetcode-problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0733-flood-fill](https://github.com/jay-tau/leetcode-problems/tree/master/0733-flood-fill) |
 | [0875-koko-eating-bananas](https://github.com/jay-tau/leetcode-problems/tree/master/0875-koko-eating-bananas) |
+| [1049-last-stone-weight-ii](https://github.com/jay-tau/leetcode-problems/tree/master/1049-last-stone-weight-ii) |
 | [1254-number-of-closed-islands](https://github.com/jay-tau/leetcode-problems/tree/master/1254-number-of-closed-islands) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/jay-tau/leetcode-problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1552-magnetic-force-between-two-balls](https://github.com/jay-tau/leetcode-problems/tree/master/1552-magnetic-force-between-two-balls) |
@@ -98,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0410-split-array-largest-sum](https://github.com/jay-tau/leetcode-problems/tree/master/0410-split-array-largest-sum) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jay-tau/leetcode-problems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/jay-tau/leetcode-problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1049-last-stone-weight-ii](https://github.com/jay-tau/leetcode-problems/tree/master/1049-last-stone-weight-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jay-tau/leetcode-problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
 |  |
@@ -248,4 +250,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/jay-tau/leetcode-problems/tree/master/0646-maximum-length-of-pair-chain) |
+## Knapsack Problem
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/jay-tau/leetcode-problems/tree/master/1049-last-stone-weight-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/jay-tau/leetcode-problems/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
