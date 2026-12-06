@@ -15,15 +15,13 @@ class Solution:
             if x >= n:
                 return 0
 
-            not_take: int = 0 + f(x + 1, target)
-            take: int = 0
+            res: int = 0
+            res = max(res, 0 + f(x + 1, target))  # not-take
             if target >= stones[x]:
-                take = stones[x] + f(x + 1, target - stones[x])
+                res = max(res, stones[x] + f(x + 1, target - stones[x]))  # take
 
-            return max(take, not_take)
+            return res
 
         subsequence_sum = f(0, sum_stones // 2)
-
-        print(subsequence_sum, sum_stones - subsequence_sum)
 
         return abs((sum_stones - subsequence_sum) - subsequence_sum)
