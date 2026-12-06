@@ -17,13 +17,12 @@ class Solution:
 
             res: int = 0
             res = max(res, 0 + f(x + 1, target))  # not-take
+
             if target >= stones[x]:
-                res = max(res, stones[x] + f(x + 1, target - stones[x]))  # take
+                res = max(res, stones[x] + f(x + 1, target - stones[x]))  ## take
 
             return res
 
         subsequence_sum = f(0, sum_stones // 2)
 
-        return (
-            sum_stones - subsequence_sum
-        ) - subsequence_sum  # subsequence_sum is always smaller/equal
+        return abs((sum_stones - subsequence_sum) - subsequence_sum)
