@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/jay-tau/leetcode-problems/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/jay-tau/leetcode-problems/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/jay-tau/leetcode-problems/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0200-number-of-islands](https://github.com/jay-tau/leetcode-problems/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
@@ -60,12 +61,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0079-word-search](https://github.com/jay-tau/leetcode-problems/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/jay-tau/leetcode-problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/jay-tau/leetcode-problems/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/jay-tau/leetcode-problems/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jay-tau/leetcode-problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/jay-tau/leetcode-problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/jay-tau/leetcode-problems/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/jay-tau/leetcode-problems/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jay-tau/leetcode-problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -73,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/jay-tau/leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/jay-tau/leetcode-problems/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/jay-tau/leetcode-problems/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jay-tau/leetcode-problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
@@ -80,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0063-unique-paths-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/jay-tau/leetcode-problems/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/jay-tau/leetcode-problems/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/jay-tau/leetcode-problems/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/jay-tau/leetcode-problems/tree/master/1254-number-of-closed-islands) |
