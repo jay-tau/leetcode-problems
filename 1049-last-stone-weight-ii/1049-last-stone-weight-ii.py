@@ -24,4 +24,6 @@ class Solution:
 
         subsequence_sum = f(0, sum_stones // 2)
 
-        return abs((sum_stones - subsequence_sum) - subsequence_sum)
+        return (
+            sum_stones - subsequence_sum
+        ) - subsequence_sum  # subsequence_sum is always smaller/equal
