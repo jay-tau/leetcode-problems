@@ -1,4 +1,4 @@
-from heapq import heappush, heappop
+from collections import deque
 
 
 class Solution:
@@ -6,17 +6,17 @@ class Solution:
         m: int = len(grid)
         n: int = len(grid[0])
 
-        pq = []  # (distance, x, y)
+        q: deque[tuple[int, int, int]] = deque()  # (distance, x, y)
 
         for i in range(m):
             for j in range(n):
                 if grid[i][j] == 2:  # rotten
-                    heappush(pq, (0, i, j))
+                    q.append((0, i, j))
 
         time_needed: int = 0
 
-        while pq:
-            distance, x, y = heappop(pq)
+        while q:
+            distance, x, y = q.popleft()
 
             if grid[x][y] == 1:
                 grid[x][y] = 2
@@ -31,7 +31,7 @@ class Solution:
                 ny: int = y + dy[i]
 
                 if 0 <= nx < m and 0 <= ny < n and grid[nx][ny] == 1:
-                    heappush(pq, (distance + 1, nx, ny))
+                    q.append((distance + 1, nx, ny))
 
         for i in range(m):
             for j in range(n):
