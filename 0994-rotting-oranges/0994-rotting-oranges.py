@@ -18,9 +18,8 @@ class Solution:
         while q:
             distance, x, y = q.popleft()
 
-            if grid[x][y] == 1:
-                grid[x][y] = 2
-                time_needed = max(time_needed, distance)
+            # Process current node
+            time_needed = max(time_needed, distance)
 
             # Find valid neighbors and add to queue
             dx: tuple[int, int, int, int] = (-1, 1, 0, 0)
@@ -31,6 +30,7 @@ class Solution:
                 ny: int = y + dy[i]
 
                 if 0 <= nx < m and 0 <= ny < n and grid[nx][ny] == 1:
+                    grid[nx][ny] = 2  # Mark visited
                     q.append((distance + 1, nx, ny))
 
         for i in range(m):
