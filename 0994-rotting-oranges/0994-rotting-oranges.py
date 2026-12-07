@@ -35,13 +35,7 @@ class Solution:
 
         for i in range(m):
             for j in range(n):
-                if grid[i][j] == 0:
-                    pass
-                elif grid[i][j] == 1:
+                if grid[i][j] == 1:
                     return -1
-                elif grid[i][j] == 2:
-                    pass
-                else:
-                    print(f"Unexpected value at grid[{i}][{j}]: {grid[i][j]}")
 
         return time_needed
