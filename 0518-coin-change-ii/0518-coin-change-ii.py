@@ -12,11 +12,9 @@ class Solution:
             
             if amount_so_far == amount:
                 return 1
-            elif amount_so_far >= amount:
-                return 0
             
             res: int = 0
-            if amount_so_far + coins[i] <= amount:
+            if (amount_so_far + coins[i]) <= amount:
                 res += f(i, amount_so_far + coins[i])
             res += f(i + 1, amount_so_far)
             return res
