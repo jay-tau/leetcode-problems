@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/jay-tau/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0079-word-search](https://github.com/jay-tau/leetcode-problems/tree/master/0079-word-search) |
 | [0424-longest-repeating-character-replacement](https://github.com/jay-tau/leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
+| [1143-longest-common-subsequence](https://github.com/jay-tau/leetcode-problems/tree/master/1143-longest-common-subsequence) |
 | [2409-count-days-spent-together](https://github.com/jay-tau/leetcode-problems/tree/master/2409-count-days-spent-together) |
 ## Array
 |  |
@@ -114,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0646-maximum-length-of-pair-chain](https://github.com/jay-tau/leetcode-problems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/jay-tau/leetcode-problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1049-last-stone-weight-ii](https://github.com/jay-tau/leetcode-problems/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/jay-tau/leetcode-problems/tree/master/1143-longest-common-subsequence) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jay-tau/leetcode-problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
 |  |
@@ -282,4 +284,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/jay-tau/leetcode-problems/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/jay-tau/leetcode-problems/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
