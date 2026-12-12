@@ -1,6 +1,3 @@
-from functools import cache
-
-
 class Solution:
     def findLength(self, nums1: list[int], nums2: list[int]) -> int:
         m: int = len(nums1)
@@ -16,15 +13,11 @@ class Solution:
                 return dp[i][j]
 
             if nums1[i] == nums2[j]:
-                dp[i][j] =  1 + f(i + 1, j + 1)
+                dp[i][j] = 1 + f(i + 1, j + 1)
             else:
                 dp[i][j] = 0
-            
+
             return dp[i][j]
-
-
-        
-        # print(dp)
 
         ans: int = 0
         for i in range(m):
