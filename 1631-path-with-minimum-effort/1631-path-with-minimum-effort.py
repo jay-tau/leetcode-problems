@@ -18,11 +18,12 @@ class Solution:
                 continue
 
             visited[x][y] = True
-            dists[x][y] = d
+            if x == m-1 and y == n-1:
+                return d
 
             for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
                 if (0 <= nx < m and 0 <= ny < n) and not visited[nx][ny]:
                     neighbor_dist = max(d, abs(heights[nx][ny] - heights[x][y]))
                     heappush(pq, (neighbor_dist, nx, ny))
 
-        return dists[m - 1][n - 1]
+        return -1
