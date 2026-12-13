@@ -5,14 +5,13 @@ class Solution:
     def nextGreaterElements(self, nums: list[int]) -> list[int]:
         n: int = len(nums)
 
-        l: list[int] = nums * (2)
         ans: list[int] = [-1] * (n)
 
         stack: deque[int] = deque()
 
         for _ in range(2):
             for i in range(n - 1, -1, -1):
-                x: int = l[i]
+                x: int = nums[i]
 
                 while len(stack) > 0 and stack[-1] <= x:
                     stack.pop()
