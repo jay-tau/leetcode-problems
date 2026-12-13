@@ -16,8 +16,7 @@ class Solution:
                 while len(stack) > 0 and stack[-1] <= x:
                     stack.pop()
 
-                if i < n:
-                    ans[i] = stack[-1] if len(stack) > 0 else -1
+                ans[i] = stack[-1] if len(stack) > 0 else -1
 
                 stack.append(x)
 
