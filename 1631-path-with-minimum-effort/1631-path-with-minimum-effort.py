@@ -7,7 +7,6 @@ class Solution:
         n: int = len(heights[0])
 
         visited: list[list[bool]] = [[False] * n for _ in range(m)]
-        dists: list[list[int]] = [[0] * n for _ in range(m)]
 
         pq: list[tuple[int, int, int]] = [(0, 0, 0)]  # (wt, x, y)
 
@@ -18,12 +17,15 @@ class Solution:
                 continue
 
             visited[x][y] = True
-            if x == m-1 and y == n-1:
+
+            if x == m - 1 and y == n - 1:
                 return d
 
             for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
                 if (0 <= nx < m and 0 <= ny < n) and not visited[nx][ny]:
-                    neighbor_dist = max(d, abs(heights[nx][ny] - heights[x][y]))
+                    current_jump = abs(heights[nx][ny] - heights[x][y])
+                    neighbor_dist = max(d, current_jump)
+
                     heappush(pq, (neighbor_dist, nx, ny))
 
         return -1
