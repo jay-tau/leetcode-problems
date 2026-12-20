@@ -3,10 +3,10 @@ from collections import deque
 
 class StockSpanner:
     def __init__(self):
-        self.stack = deque()
+        self.stack: deque[tuple[int, int]] = deque()  # [(price, days)]
 
     def next(self, price: int) -> int:
-        st = self.stack
+        st: deque[tuple[int, int]] = self.stack
 
         res: int = 1
 
@@ -14,7 +14,7 @@ class StockSpanner:
             _, days = st.pop()
             res += days
 
-        st.append((price, res))
+        st.append( (price, res) )
 
         return res
 
