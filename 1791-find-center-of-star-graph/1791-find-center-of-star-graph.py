@@ -1,12 +1,9 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        s: set[int] = set()
-        for u, v in edges:
-            if u in s:
-                return u
-            if v in s:
-                return v
-            s.add(u)
-            s.add(v)
-        
-        return -1
+        u, v = edges[0]
+        e2: list[int] = edges[1]
+
+        if u in e2:
+            return u
+        else:
+            return v
