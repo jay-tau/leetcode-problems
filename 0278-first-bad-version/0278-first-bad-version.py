@@ -14,4 +14,4 @@ class Solution:
             else:
                 lo = mid
         
-        return lo + 1
+        return hi
